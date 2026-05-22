@@ -1,0 +1,20 @@
+<main class="kiosk-container">
+  <header class="kiosk-header">
+    <h1>IT 05-1</h1>
+  </header>
+  
+  <section class="main-action-area">
+    <div class="primary-action">
+      <button class="btn-get-ticket" (click)="getTicket()" [disabled]="isLoading">
+        <span *ngIf="!isLoading">รับบัตรคิว</span>
+        <span *ngIf="isLoading" class="spinner"></span>
+      </button>
+    </div>
+
+    <div class="secondary-action">
+      <button class="btn-clear-queue" (click)="goToClear()">
+        ล้างคิว
+      </button>
+    </div>
+  </section>
+</main>
